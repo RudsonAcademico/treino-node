@@ -1,5 +1,8 @@
 {
   "devDependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "get-root-path": "^3.0.1",
     "nodemon": "^3.1.11"
   }
 }
